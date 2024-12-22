@@ -1,7 +1,8 @@
 ---
 title: "A Birthday Gift: The Coffee Mug Rack"
 date: 2024-09-30
-summary: For Lori’s birthday this year, I wanted to make her something meaningful, practical, and just a little bit stylish.
+summary: "For Lori’s birthday this year, I wanted to make her something meaningful, practical, and just a little bit stylish."
+cover: lori-mug-rack.jpg
 tags:
   - woodworking
   - crafts
@@ -9,8 +10,6 @@ tags:
 ---
 
 For Lori’s birthday this year, I wanted to make her something meaningful, practical, and just a little bit stylish. Lori has a deep love for coffee mugs, a passion that, despite her best efforts, often overflows cabinets and shelves. Enter the coffee mug rack: a solution for storage, a display for her favorites, and a quiet way to say, “I love you.”
-
-![Mugs and... hey, where are the pugs?](images/lori-mug-rack.jpg)
 
 ## Design and Materials
 I made the rack from recycled pallet wood, a deliberate choice to incorporate the "shabby chic" aesthetic Lori enjoys. The weathered wood adds character, while the alternating-length vertical boards lend it a modern edge we both appreciate. It’s a meeting of styles, much like us.

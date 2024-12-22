@@ -2,6 +2,7 @@
 title: "The Mystery Machine: A Halloween Tale of Craft Supplies and Canine Commitment"
 date: 2024-10-27
 summary: This Halloween, our dog, Tabitha (Tabi), became a mobile Scooby-Doo.
+cover: tabitha-scooby.jpg
 tags:
   - crafts
   - lori
@@ -20,9 +21,6 @@ A spare wheel decal was added to the front because every good vehicle needs a sp
 
 ## Public Reception
 Tabi debuted her Mystery Machine at the Saving Grace Supply Company costume contest. 
-
-![Ruh Roh](images/tabitha-scooby.jpg)
-
 
 [You can see the Facebook post here.](https://www.facebook.com/SGSupplyCo/posts/pfbid0RfTeDuho94BYuWZEqWVvwt9A4FfAkApmtKhfrnZzuKPtoHiDev3FyGa5ASM3H8pTl)
 
