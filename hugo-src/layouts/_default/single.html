@@ -29,7 +29,9 @@
       {{ end }}
     </span>
   {{ end }}
-  {{ partial "cover.html" . }}
+  {{ if not .Params.hideCoverOnSingle }}
+    {{ partial "cover.html" . }}
+  {{ end }}
 
   {{ if (.Params.Toc | default .Site.Params.Toc) }}
     <div class="table-of-contents">

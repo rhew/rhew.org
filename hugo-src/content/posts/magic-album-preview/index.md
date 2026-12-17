@@ -1,6 +1,8 @@
 ---
 title: "Magic Album Preview"
 date: 2026-12-16
+cover: "cover.png"
+hideCoverOnSingle: true
 tags:
   - 3d-printing
   - code
@@ -10,6 +12,8 @@ tags:
 ---
 
 Years ago, I made Lori an easy button for Sonos. This time, the album is the button.
+
+<!--more-->
 
 {{< video src="magic-album-preview.mp4" >}}
 
